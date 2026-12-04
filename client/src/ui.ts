@@ -217,7 +217,7 @@ export class UI {
       this.profile = { ...this.profile, name, color };
       this.callbacks.onProfileChange(this.profile);
       if (join) {
-        const code = codeInput.value.trim().toUpperCase();
+        const code = codeInput.value.trim();
         if (code.length < 4) {
           error.textContent = 'Enter the invite code your host shared with you.';
           this.callbacks.onUiSound('error');

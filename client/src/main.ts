@@ -303,7 +303,7 @@ async function boot(): Promise<void> {
       window.setTimeout(() => bootScreen.remove(), 600);
       const params = new URLSearchParams(window.location.search);
       const room = params.get('room');
-      if (room) ui.openSetup('join', room.toUpperCase());
+      if (room) ui.openSetup('join', room);
     }, 220);
   } catch (error) {
     const message = error instanceof Error ? error.message : String(error);
