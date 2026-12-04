@@ -1,0 +1,32 @@
+{
+  "name": "lost-signal",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "LOST SIGNAL — a cooperative 2-4 player first-person low-poly horror-comedy escape game.",
+  "workspaces": [
+    "packages/shared",
+    "server",
+    "client"
+  ],
+  "scripts": {
+    "build:shared": "tsc -p packages/shared/tsconfig.json",
+    "dev": "npm run build:shared && concurrently -n server,client -c cyan,magenta \"npm:dev:server\" \"npm:dev:client\"",
+    "dev:server": "npm run dev -w server",
+    "dev:client": "npm run dev -w client",
+    "build": "npm run build:shared && npm run typecheck && npm run build -w client",
+    "start": "npm run start -w server",
+    "typecheck": "tsc -p packages/shared/tsconfig.json --noEmit && tsc -p server/tsconfig.json --noEmit && tsc -p client/tsconfig.json --noEmit",
+    "test": "npm run build:shared && vitest run",
+    "test:watch": "npm run build:shared && vitest",
+    "preview": "npm run build && npm run start"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.4"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "name": "LOST SIGNAL",
+  "short_name": "LOST SIGNAL",
+  "description": "Cooperative 2-4 player first-person escape game set in the abandoned Sector 09 research facility.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "landscape",
+  "background_color": "#0b131f",
+  "theme_color": "#0b131f",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/art/cover.jpg",
+      "sizes": "1184x880",
+      "type": "image/jpeg",
+      "label": "Four explorers enter Sector 09"
+    },
+    {
+      "src": "/art/menu.jpg",
+      "sizes": "1392x752",
+      "type": "image/jpeg",
+      "label": "The abandoned research facility"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#0b131f" />
+    <meta name="description" content="LOST SIGNAL — a cooperative 2-4 player first-person escape game set in the abandoned research facility Sector 09." />
+    <meta property="og:title" content="LOST SIGNAL" />
+    <meta property="og:description" content="Four explorers. One signal. Nobody leaves alone. A cooperative 2-4 player horror-comedy escape game." />
+    <meta property="og:image" content="/art/cover.jpg" />
+    <meta property="og:type" content="website" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="LOST SIGNAL" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/icon.svg" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="preload" as="image" href="/art/menu.jpg" />
+    <title>LOST SIGNAL — Sector 09</title>
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="render-canvas" aria-label="LOST SIGNAL game view"></canvas>
+      <div id="ui"></div>
+      <div id="boot-screen">
+        <div class="boot-inner">
+          <div class="boot-logo">
+            <img src="/logo.svg" alt="LOST SIGNAL" />
+          </div>
+          <div class="boot-bar"><span id="boot-fill"></span></div>
+          <div class="boot-status" id="boot-status">ESTABLISHING SIGNAL…</div>
+        </div>
+      </div>
+    </div>
+    <noscript>LOST SIGNAL needs JavaScript enabled to run.</noscript>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
